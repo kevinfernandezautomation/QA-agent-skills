@@ -1,0 +1,120 @@
+GUÍA DE INSTALACIÓN DE ISTQB® SKILLS
+===================================
+Traducción y adaptación al español del contenido proporcionado.
+
+1. CÓMO INSTALAR
+
+Cada skill (habilidad) es una carpeta que contiene un archivo SKILL.md y una carpeta references/. Se instala una sola vez y el agente utiliza la habilidad adecuada cuando una tarea la requiere, siempre que admita este mecanismo.
+
+Descargar todas las habilidades:
+https://istqbskills.com/api/download.php?skill=all
+
+2. QUÉ CONTIENE UNA SKILL
+
+El archivo SKILL.md contiene las instrucciones y la carpeta references/ contiene material detallado: reglas de técnicas, plantillas y listas de verificación.
+
+Las habilidades se distribuyen en archivos ZIP para conservar ambos elementos y su estructura correcta:
+
+.claude/skills/
+├── test-design/
+│   ├── SKILL.md
+│   └── references/
+│       ├── data-based-techniques.md
+│       ├── rule-and-behavior-based-techniques.md
+│       └── …
+└── defect-reporting/
+    ├── SKILL.md
+    └── references/ …
+
+SKILL.md contiene las instrucciones que sigue el agente. Una referencia como data-based-techniques.md se consulta en el paso que la menciona; por ejemplo, en el paso 4 de Test Design, antes de determinar particiones y valores límite.
+
+3. CÓMO SE CARGAN LAS REFERENCIAS
+
+En un agente compatible no es necesario cargar las referencias manualmente. El agente las consulta bajo demanda para mantener un contexto reducido y enfocado.
+
+Paso 1. Siempre: el agente conoce el nombre y la descripción breve de cada habilidad.
+Paso 2. Cuando una tarea coincide: lee SKILL.md y sigue su flujo de trabajo.
+Paso 3. Cuando un paso lo requiere: abre el archivo de referencia indicado, por ejemplo references/data-based-techniques.md.
+
+Cada SKILL.md termina con una tabla References que indica qué archivo consultar y en qué paso.
+
+Reglas importantes:
+- Mantener references/ junto a SKILL.md dentro de la carpeta de cada habilidad.
+- No renombrar, mover ni eliminar la estructura de los archivos.
+- No copiar únicamente SKILL.md.
+- Instalar la carpeta completa o el ZIP completo.
+- Para actualizar, reemplazar la carpeta completa.
+
+4. CLAUDE CODE
+
+Instalación por proyecto (compartida con el equipo mediante Git): .claude/skills/
+Instalación personal (disponible en todos los proyectos): ~/.claude/skills/
+
+Paso 1. Descargar istqb-skills-all.zip desde el enlace de la sección 1.
+Paso 2. Abrir una terminal en la raíz del proyecto y colocar el ZIP en esa ubicación.
+Paso 3. Ejecutar los siguientes comandos en una terminal compatible con Bash:
+
+mkdir -p .claude/skills
+unzip istqb-skills-all.zip -d .claude/skills
+
+Paso 4. Comprobar que cada carpeta contiene SKILL.md y references/.
+Paso 5. Abrir Claude Code en el proyecto y solicitar una tarea en lenguaje natural.
+
+Ejemplos:
+- Escribe casos de prueba para este requisito.
+- Registra estos fallos de prueba como defectos.
+
+La habilidad correspondiente se carga automáticamente cuando el agente identifica una tarea compatible.
+
+5. CLAUDE: APLICACIONES WEB Y DE ESCRITORIO
+
+Paso 1. Entrar en https://claude.ai/ o abrir la aplicación de escritorio.
+Paso 2. Descargar el ZIP individual de la habilidad deseada desde su página en ISTQB Skills.
+Paso 3. Abrir la configuración de Skills de Claude, si está disponible en la cuenta.
+Paso 4. Cargar el ZIP individual completo, sin separar SKILL.md de references/.
+Paso 5. Habilitar la habilidad si la interfaz lo requiere.
+Paso 6. Iniciar una conversación y solicitar una tarea relacionada con la habilidad.
+
+Cada ZIP individual contiene SKILL.md y references/, por lo que no se necesitan archivos adicionales para instalar esa habilidad. La ubicación exacta de los controles puede variar según la versión y la cuenta.
+
+6. OTROS AGENTES
+
+SKILL.md es un formato abierto.
+
+Si el agente admite este formato:
+- Descargar y descomprimir las habilidades.
+- Colocar las carpetas completas en el directorio de skills del agente, según su documentación.
+- Solicitar una tarea relacionada con la habilidad.
+
+Si el agente no admite el formato de manera nativa:
+- Descomprimir la carpeta en una ubicación del proyecto.
+- Indicar al agente dónde se encuentra SKILL.md, por ejemplo mediante AGENTS.md o un prompt de sistema.
+- Asegurarse de que el agente tenga acceso a los archivos para consultar las referencias cuando las instrucciones lo indiquen.
+
+Ejemplo de instrucción:
+Lee test-design/SKILL.md, sigue su flujo de trabajo y consulta los archivos de references/ cuando el paso correspondiente lo requiera. Genera casos de prueba para el requisito proporcionado.
+
+Las rutas de SKILL.md son relativas a la carpeta de la habilidad. Sin soporte nativo, la selección y carga automática no están garantizadas.
+
+7. AGREGAR CONTEXTO PROPIO
+
+Estas habilidades constituyen una base estándar. Se pueden agregar habilidades propias de la organización junto a las existentes, por ejemplo:
+- Campos del sistema de gestión de defectos.
+- Herramientas de gestión de pruebas.
+- Convenciones de nombres.
+- Listas de verificación regulatorias.
+
+Mantener las habilidades ISTQB® originales sin modificaciones para facilitar su actualización cuando se publique una nueva versión.
+
+8. DESCARGAS Y RECURSOS
+
+Sitio de ISTQB Skills:
+https://istqbskills.com/
+
+Descarga de todas las habilidades:
+https://istqbskills.com/api/download.php?skill=all
+
+Repositorio adicional compartido por Kevin Fernández:
+https://github.com/kevinfernandezautomation/QA-agent-skills.git
+
+Nota: esta guía se basa en el texto proporcionado. No se han verificado los ZIP, la interfaz actual de Claude ni el contenido del repositorio mediante una instalación real.
