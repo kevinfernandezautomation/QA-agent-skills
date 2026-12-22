@@ -1,0 +1,207 @@
+GUÍA PRÁCTICA: ISTQB SKILLS CON GEMINI, CHATGPT Y CLAUDE
+22 de diciembre de 2026 | Español | Nivel principiante a intermedio
+
+1. QUÉ SON Y CÓMO FUNCIONAN
+
+ISTQB Skills es el proyecto identificado en las capturas como una iniciativa de A4Q (Alliance for Qualification). Ofrece instrucciones reutilizables para asistentes de IA orientadas a actividades de pruebas de software. No son certificaciones ni sustituyen el criterio profesional.
+
+El agente consulta inicialmente el nombre y la descripción de cada habilidad; cuando identifica una tarea pertinente, carga las instrucciones completas y consulta los recursos adicionales que necesita. Esto se conoce como carga progresiva. Una skill no reentrena el modelo ni garantiza resultados correctos.
+
+2. CATÁLOGO POR ÁREA (43 habilidades visibles, 9 áreas)
+Los nombres ingleses permiten localizar cada tarjeta en el catálogo original. Las explicaciones son síntesis de las capturas.
+
+2.1 Análisis y diseño de pruebas (10)
+01. Boundary Value Analysis — Análisis de valores límite: selecciona valores en las fronteras de particiones ordenadas y mide cobertura.
+02. Combinatorial Testing — Pruebas combinatorias: reduce combinaciones mediante cobertura de valores o pares y criterios de riesgo.
+03. Decision Table Testing — Tablas de decisión: representa reglas, condiciones y acciones; detecta conflictos y genera pruebas por regla factible.
+04. Exploratory Testing — Pruebas exploratorias: prepara sesiones acotadas, registra hallazgos y cobertura.
+05. Model-Based Testing — Pruebas basadas en modelos: construye modelos, selecciona criterios y deriva casos.
+06. State Transition Testing — Transición de estados: modela estados, eventos y condiciones; genera secuencias de prueba.
+07. Test Analysis — Análisis de pruebas: revisa requisitos, identifica ambigüedades y prioriza condiciones de prueba.
+08. Test Data — Datos de prueba: define datos, fuentes seguras, preparación y renovación.
+09. Test Design — Diseño de pruebas: selecciona técnicas y genera casos trazables con resultados esperados.
+10. White-Box Testing — Caja blanca: deriva pruebas del flujo de control y analiza cobertura estructural.
+
+2.2 Gestión de pruebas (5)
+11. Regression Test Selection — Selección de regresión: analiza impactos y prioriza confirmación y regresión.
+12. Risk-Based Testing — Pruebas basadas en riesgos: evalúa riesgos y determina alcance, prioridad y profundidad.
+13. Test Estimation — Estimación: compara técnicas de estimación, supuestos y rangos de esfuerzo.
+14. Test Monitoring & Reporting — Monitoreo e informes: mide avance, criterios de salida y acciones de control.
+15. Test Planning — Planificación: define objetivos, alcance, enfoque, riesgos, calendario y comunicación.
+
+2.3 Revisiones y defectos (4)
+16. Defect Reporting & Analysis — Reporte y análisis de defectos: estructura evidencias, severidad, prioridad e hipótesis causales.
+17. Root Cause Analysis — Análisis de causa raíz: investiga causas y propone prevención medible.
+18. Static & Dynamic Analysis — Análisis estático y dinámico: identifica problemas de código y diseño y prioriza hallazgos.
+19. Work Product Review — Revisión de productos de trabajo: define roles, técnicas, listas de comprobación y seguimiento.
+
+2.4 Automatización de pruebas (3)
+20. Automated Test Failure Analysis — Análisis de fallos automatizados: distingue fallos reales, intermitencia y problemas de automatización.
+21. Test Automation Architecture — Arquitectura de automatización: diseña capas, patrones, mantenimiento e integración con pipelines.
+22. Test Automation Strategy — Estrategia de automatización: evalúa qué automatizar, retorno, recursos y despliegue.
+
+2.5 Agile y DevOps (5)
+23. Acceptance Testing — Pruebas de aceptación: deriva criterios y casos de aceptación de procesos y reglas de negocio.
+24. Agile Test Strategy — Estrategia ágil: organiza responsabilidades, cuadrantes, automatización y mejora.
+25. BDD Scenarios — Escenarios BDD: transforma requisitos en ejemplos Given/When/Then.
+26. Continuous Testing in DevOps — Pruebas continuas: incorpora pruebas y controles de calidad al pipeline.
+27. Test-Driven Development — Desarrollo dirigido por pruebas: guía el ciclo prueba fallida, implementación y refactorización.
+
+2.6 Pruebas no funcionales (3)
+28. Accessibility Review — Accesibilidad: evalúa barreras y prioriza hallazgos según impacto.
+29. Performance Testing — Rendimiento: establece objetivos, perfiles de carga y análisis de resultados.
+30. Usability Testing — Usabilidad: selecciona métodos de evaluación y reporta hallazgos.
+
+2.7 Pruebas de seguridad (3)
+31. Security Test Design — Diseño de seguridad: define pruebas autorizadas, datos seguros y comportamiento esperado.
+32. Security Test Planning — Planificación de seguridad: identifica activos, amenazas, riesgos y alcance autorizado.
+33. Security Test Reporting — Informes de seguridad: valida hallazgos, descarta falsos positivos y comunica confidencialmente.
+
+2.8 IA y pruebas (5)
+34. AI System Testing — Pruebas de sistemas de IA: considera calidad, riesgos, oráculos y evaluación estadística.
+35. ML Data Testing — Pruebas de datos de ML: evalúa calidad, representatividad, etiquetas y sesgos.
+36. ML Model Testing — Pruebas de modelos ML: analiza métricas, umbrales, robustez, sobreajuste y deriva.
+37. Prompt Engineering for Testing — Ingeniería de prompts: diseña y refina instrucciones para generar productos de prueba.
+38. Reviewing AI-Generated Testware — Revisión de productos de prueba generados por IA: comprueba errores, sesgos, privacidad y variabilidad.
+
+2.9 Industria y plataforma (5)
+39. Automotive Software Testing — Software automotriz: selecciona métodos según ASIL y entornos MIL/SIL/HIL.
+40. Financial Systems Testing — Sistemas financieros: aborda controles, regulación, evidencia y riesgos.
+41. Gambling Systems Testing — Sistemas de apuestas: evalúa funcionalidad, matemáticas y cumplimiento jurisdiccional.
+42. Game Testing — Videojuegos: prueba mecánicas, gráficos, sonido, niveles, controles y localización.
+43. Mobile App Testing — Aplicaciones móviles: planifica cobertura de dispositivos, plataformas y entornos.
+
+3. PREPARACIÓN COMÚN EN WINDOWS
+1) Abra el catálogo ISTQB Skills de A4Q mostrado en las capturas. No se proporcionó su URL exacta y no se pudo confirmar en la búsqueda.
+2) Busque la tarjeta deseada. Pulse View skill para revisar su descripción y referencias.
+3) Pulse el icono de descarga de esa tarjeta. Para obtener el conjunto completo, use Download all; la captura muestra istqb-skills-all.zip.
+4) Abra Descargas en el Explorador de archivos. Pulse con el botón derecho sobre el ZIP y elija Extraer todo. Seleccione una carpeta, por ejemplo C:\QA\ISTQB-Skills.
+5) Localice la carpeta individual de la habilidad y abra SKILL.md con Bloc de notas o VS Code. Active la visualización de extensiones de archivo para evitar confundir .md con .md.txt.
+6) Revise las instrucciones, los metadatos iniciales (name y description) y todos los recursos o scripts. No ejecute código desconocido. Mantenga la estructura y rutas relativas originales.
+7) Estructura ilustrativa (los nombres reales pueden variar):
+   boundary-value-analysis/
+       SKILL.md
+       references/ (si existe)
+8) No confunda el ZIP de todas las habilidades con el paquete individual. Empiece por una habilidad y compruebe que funciona.
+
+4. GOOGLE GEMINI — EJEMPLO: BOUNDARY VALUE ANALYSIS
+Sitio: https://gemini.google.com/
+
+A. Instalación nativa
+1) Inicie sesión en una cuenta personal elegible (18 años o más).
+2) En el menú lateral abra Personalizar (Customize); si no aparece, abra Más.
+3) Seleccione Skills/Habilidades en la parte superior.
+4) Pulse Crear y seleccione Subir (Upload).
+5) Seleccione la carpeta individual de Boundary Value Analysis previamente extraída, con SKILL.md en su raíz. Si no hay referencias, puede seleccionar directamente SKILL.md. Evite ZIP: la documentación más reciente indica que los archivos comprimidos no se admiten.
+6) Compruebe que el nombre use minúsculas y guiones; revise descripción, instrucciones y archivos asociados.
+7) Confirme la creación y verifique que la habilidad aparezca en su listado. Habilite su uso automático si lo desea.
+8) Abra un chat nuevo. Escriba / o @ según la interfaz, seleccione la habilidad y escriba el prompt de ejemplo.
+9) Si no aparece, compruebe la cuenta, el despliegue y la estructura. Puede crearla manualmente desde Crear > Crear manualmente, copiando el contenido de SKILL.md y adjuntando referencias compatibles. Los scripts con acceso a Internet no son compatibles.
+
+B. Alternativa si todavía aparece Gems
+Google anunció la transición de Gems a Skills desde noviembre de 2026 para cuentas personales y durante 2027 para cuentas laborales o educativas. Si su interfaz conserva Gems, abra Configuración > Gems > Nueva Gem. Nombre: QA - Valores límite. Pegue las instrucciones del SKILL.md en Instrucciones, adjunte referencias en Conocimiento y guarde. Abra esa Gem para usarla. Esto es una adaptación, no una importación nativa del paquete.
+
+C. Prompt para copiar
+Aplica Boundary Value Analysis. Un campo Edad acepta únicamente números enteros de 18 a 65 inclusive. Genera casos con análisis de valores límite de tres valores. Incluye ID, dato, resultado esperado y cobertura. Responde en español y no inventes requisitos.
+
+Resultado esperado ilustrativo:
+BVA-01 | 17 | Rechazado
+BVA-02 | 18 | Aceptado
+BVA-03 | 19 | Aceptado
+BVA-04 | 64 | Aceptado
+BVA-05 | 65 | Aceptado
+BVA-06 | 66 | Rechazado
+Verificación: seis valores cubren ambos límites y sus vecinos inmediatos. No se han ejecutado pruebas reales.
+
+5. CHATGPT — EJEMPLO: DECISION TABLE TESTING
+Sitio: https://chatgpt.com/
+
+A. Instalación nativa para cuentas elegibles
+La documentación de OpenAI indica disponibilidad en Business, Enterprise, Healthcare y Edu, sujeta a configuración. No presuponga que Plus dispone de la misma opción.
+1) Descargue y revise Decision Table Testing.
+2) Abra Complementos/Plugins en el menú lateral y entre en la pestaña Habilidades del directorio.
+3) Pulse Agregar > Cargar desde su computadora.
+4) Seleccione el paquete individual en el formato que admita el selector. Si no acepta el ZIP, utilice el editor para recrear las instrucciones y recursos compatibles.
+5) Espere la revisión de seguridad; compruebe el estado y que la habilidad esté instalada. Si requiere revisión, resuelva las observaciones antes de utilizarla.
+6) Inicie un chat y solicite expresamente aplicar Decision Table Testing. La selección también puede ser automática cuando corresponda.
+
+B. Alternativa recomendada para ChatGPT Plus: GPT personalizado
+1) Abra https://chatgpt.com/gpts y pulse Crear si su cuenta lo permite.
+2) Entre en la configuración del GPT. Nombre: QA ISTQB - Tablas de decisión.
+3) Descripción: genera tablas de decisión y casos trazables a reglas de negocio.
+4) Abra SKILL.md con un editor y copie sus instrucciones al campo Instrucciones del GPT. Conserve las reglas de aplicación y los criterios de salida; no es necesario copiar los delimitadores YAML como configuración.
+5) Añada los archivos de referencia compatibles en Conocimiento. Si un .md no se admite, guarde una copia .txt sin modificar el contenido.
+6) Añada: 'Responde en español, declara supuestos y no afirmes que ejecutaste pruebas si solo las diseñaste'.
+7) Mantenga desactivadas las capacidades externas que no necesite. Pruebe el GPT en la vista previa con el prompt siguiente.
+8) Guarde con acceso privado para empezar. Abra el GPT guardado cuando quiera reutilizarlo.
+9) Si no puede crear GPTs, cree un Proyecto desde el menú lateral, agregue los archivos como fuentes y pegue las instrucciones en el menú de configuración del proyecto. Inicie los chats dentro de ese proyecto.
+10) Un GPT o Proyecto no equivale a una skill nativa: no garantiza carga progresiva ni ejecución de los scripts originales.
+
+C. Prompt para copiar
+Aplica Decision Table Testing. Una tienda concede 10% de descuento únicamente si el cliente es miembro y la compra es de al menos 100 dólares. Construye una tabla de decisión completa y un caso por regla. Indica resultados esperados en español.
+
+Resultado esperado ilustrativo:
+Regla | Miembro | Compra >= 100 | Descuento | Ejemplo
+R1    | Sí      | Sí            | 10%       | 100 USD -> 90 USD
+R2    | Sí      | No            | 0%        | 99 USD -> 99 USD
+R3    | No      | Sí            | 0%        | 100 USD -> 100 USD
+R4    | No      | No            | 0%        | 99 USD -> 99 USD
+Verificación: cuatro combinaciones factibles cubiertas. El ejemplo supone importes antes de impuestos y ausencia de otros descuentos.
+
+6. CLAUDE — EJEMPLO: BDD SCENARIOS
+Sitio: https://claude.ai/
+
+A. Instalación nativa
+1) Descargue BDD Scenarios del catálogo y extraiga el ZIP para revisar su contenido.
+2) Compruebe que SKILL.md contiene name y description y que las referencias existan.
+3) Si necesita recomprimir, pulse con el botón derecho sobre la carpeta individual y elija Comprimir en archivo ZIP. El ZIP debe contener la carpeta de la habilidad con SKILL.md dentro, sin niveles de carpetas innecesarios.
+4) Inicie sesión en Claude. En Configuración, compruebe que la ejecución de código y creación de archivos esté habilitada. En cuentas administradas, consulte al propietario si está bloqueada.
+5) Abra Complementos/Plugins en la barra lateral o https://claude.ai/plugins.
+6) Pulse Agregar > Cargar complemento y seleccione el ZIP individual. Si conserva la interfaz Personalizar, use Personalizar > Habilidades > + > Crear habilidad > Cargar una habilidad.
+7) Compruebe que aparezca en sus complementos o habilidades y que esté habilitada. Si hay un error de estructura, revise el ZIP y sus metadatos.
+8) Abra un chat nuevo y escriba el prompt siguiente. Revise cualquier indicador de uso de la habilidad que muestre la interfaz; no dependa únicamente de que Claude diga que la utilizó.
+
+B. Prompt para copiar
+Aplica BDD Scenarios. Una aplicación permite iniciar sesión con credenciales válidas; con contraseña incorrecta debe mostrar un error y mantener al usuario fuera de la sesión. Genera dos escenarios Gherkin en español, sin inventar textos exactos del error.
+
+Resultado esperado ilustrativo:
+# language: es
+Característica: Inicio de sesión
+  Escenario: Credenciales válidas
+    Dado que existe un usuario registrado
+    Cuando introduce sus credenciales válidas
+    Entonces accede a su sesión
+  Escenario: Contraseña incorrecta
+    Dado que existe un usuario registrado
+    Cuando introduce su usuario y una contraseña incorrecta
+    Entonces se muestra un mensaje de error
+    Y no se inicia la sesión
+
+Verificación: escenario positivo y negativo, resultados observables, sin inventar mensajes. Para ejecutarlos se requieren definiciones de pasos y una herramienta compatible.
+
+C. Alternativa para Claude Code (opcional, no necesaria para la web)
+La captura muestra: unzip istqb-skills-all.zip -d .claude/skills
+Ejecute desde la raíz de un proyecto con una terminal que disponga de unzip. En Windows puede usar PowerShell:
+  Expand-Archive -Path .\istqb-skills-all.zip -DestinationPath .\.claude\skills
+Compruebe que cada habilidad quede en .claude/skills/<nombre>/SKILL.md y no bajo una carpeta intermedia del paquete. Abra Claude Code en el proyecto y solicite la tarea. Esta ruta local no instala por sí sola las habilidades en la web.
+
+7. CONTROL DE CALIDAD Y SOLUCIÓN DE PROBLEMAS
+- Si no aparece el menú Skills: revise plan, cuenta, permisos y despliegue; use la alternativa indicada.
+- Si falla la carga: extraiga el ZIP, revise la raíz, extensión, metadatos y archivos compatibles.
+- Si no se activa: habilite la habilidad, solicítela explícitamente y compruebe que la descripción coincide con la tarea.
+- Si faltan referencias: restablezca los archivos originales; no invente contenido del syllabus.
+- Compare la respuesta con una solución manual y el syllabus ISTQB aplicable. Revise trazabilidad, cobertura, resultados esperados y supuestos.
+- No cargue credenciales, datos personales de clientes ni información confidencial sin autorización. Use datos sintéticos y revise los scripts antes de habilitarlos.
+- Mantenga un registro de versión de cada skill, fecha de instalación y ejemplos validados.
+- Las tres salidas de esta guía son ejemplos didácticos elaborados para explicar la técnica, no resultados obtenidos ejecutando las plataformas.
+
+8. FUENTES Y ALCANCE
+Catálogo: seis capturas suministradas por el usuario. Se identificaron 43 habilidades en nueve áreas. No se inspeccionaron los paquetes originales ni se realizaron instalaciones en cuentas reales. Las rutas web se basan en documentación oficial consultada; pueden variar según cuenta, idioma y despliegue.
+Google Gemini Skills: https://support.google.com/gemini/answer/17094296
+Transición de Gems: https://support.google.com/gemini/answer/18560919
+Gems: https://support.google.com/gemini/answer/15146780
+OpenAI Skills: https://help.openai.com/es-419/articles/20001066-skills-in-chatgpt
+GPTs: https://help.openai.com/es-419/articles/8554397-creating-and-editing-gpts
+Proyectos: https://help.openai.com/es-419/articles/10169521-projects-in-chatgpt
+Claude Skills: https://support.claude.com/es/articles/12512180-usar-habilidades-en-claude
+Estructura Claude: https://support.claude.com/es/articles/12512198-como-crear-habilidades-personalizadas
